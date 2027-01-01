@@ -3,28 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>英语期末练习 · Unit 1</title>
-  <link rel="stylesheet" href="style.css">
+  <title>英语期末练习</title>
+  <link rel="stylesheet" href="style.css?v=2">
   <script defer src="questions.js"></script>
-  <script defer src="quiz.js"></script>
+  <script defer src="clues.js"></script>
+  <script defer src="quiz.js?v=2"></script>
 </head>
 <body>
   <header>
-    <strong>英语期末练习</strong>
+    <strong><a href="#">英语期末练习</a></strong>
+    <a href="#" id="homeLink">模式首页</a>
     <button id="map" aria-haspopup="dialog">题号导航</button>
     <span id="counter"></span>
   </header>
   <main>
-    <nav id="units" aria-label="选择单元" hidden></nav>
+    <section id="home">
+      <div class="intro">
+        <div><h1>期末复习</h1><p>6 个单元 · <span id="total"></span> 道原题</p></div>
+        <img src="desk.png" alt="" width="350" height="175">
+      </div>
+      <div class="stats">
+        <div>已练习<strong id="practiced"></strong></div>
+        <div title="最近一次作答正确的题数">已掌握<strong id="mastered"></strong></div>
+        <div title="已练习题数占全部题数的比例">学习进度<strong id="percent"></strong></div>
+      </div>
+      <progress id="coverage" aria-label="已练习题数"></progress>
+      <nav class="modes" aria-label="练习模式">
+        <a href="#1"><strong>单元专项练习</strong><span>按单元练习第 3～6 大题</span></a>
+        <a href="#random"><strong>随机刷题</strong><span>打乱全部题目和选项顺序</span></a>
+        <a href="#exam"><strong>期末模拟考试</strong><span>24 道原题，交卷后统一评分</span></a>
+        <a href="#wrong"><strong>错题强化训练</strong><span id="wrongCount"></span></a>
+        <a href="#memory"><strong>速记背诵模式</strong><span>关键词、中文翻译和记忆口诀</span></a>
+      </nav>
+    </section>
+    <section id="practice" hidden>
+    <nav id="units" aria-label="选择单元"></nav>
     <section class="intro">
       <div><h1 id="unitName"></h1><p id="unitTitle"></p></div>
       <img src="desk.png" alt="" width="350" height="175">
     </section>
     <progress id="progress" aria-label="已答题数"></progress>
     <article>
+      <section id="empty" hidden>
+        <h2>错题本是空的</h2>
+        <p>答错的题目会自动收录，重新答对后移出。</p>
+        <a href="#random">开始随机刷题</a>
+      </section>
       <section id="exercise">
         <h2 id="label"></h2>
         <p id="sentence" tabindex="-1" lang="en"></p>
+        <div id="recall" hidden>
+          <p><b>关键词</b>　<span id="keyword"></span></p>
+          <p id="meaning"></p>
+          <button id="reveal" class="primary" aria-expanded="false">显示答案</button>
+        </div>
         <div id="options" lang="en"></div>
         <section id="feedback" hidden aria-live="polite">
           <h3 id="result"></h3>
@@ -35,21 +67,33 @@
       <section id="summary" hidden>
         <h2>本轮练习完成</h2>
         <p id="score"></p>
+        <button id="reviewAll" hidden>查看全部解析</button>
         <button id="review">查看错题</button>
         <button id="restart" class="primary">再练一轮</button>
       </section>
       <footer id="actions">
         <button id="previous">上一题</button>
+        <button id="finish" hidden>交卷</button>
+        <button id="backScore" hidden>返回成绩</button>
         <button id="next" class="primary">下一题</button>
       </footer>
     </article>
+    </section>
     <p id="warning" hidden>当前浏览器无法保存进度，关闭页面后将重新开始。</p>
   </main>
   <dialog id="navigator">
     <form method="dialog"><button>关闭</button></form>
     <h2>题号导航</h2>
-    <p>✓ 答对　× 答错　· 未答</p>
+    <p id="legend">✓ 答对　× 答错　· 未答</p>
     <div id="numbers"></div>
+  </dialog>
+  <dialog id="submission">
+    <h2>确认交卷</h2>
+    <p id="submissionInfo"></p>
+    <form method="dialog">
+      <button>继续答题</button>
+      <button class="primary" id="submit">确认交卷</button>
+    </form>
   </dialog>
 </body>
 </html>
