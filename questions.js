@@ -249,4 +249,66 @@ const units = [{
       }
     ]
   }
+,
+  {
+    number: 5,
+    title: "China’s space dream",
+    groups: [
+      {
+        number: 3, title: "词汇填空",
+        items: [
+          ["All these industries have ___ the decline and in some cases reversed it by innovations of their own.", "halted", "halt", "ascended|vibrated|inflicted", "所有这些行业都通过自主创新止住了下滑势头，有些甚至扭转了这一趋势。", "先止跌，再反转。halt the decline 表示“止住下滑势头”，have 后用过去分词 halted，与 reversed 并列。"],
+          ["The city has recently devised a series of strategies mapping out a(n) ___ for the city’s development.", "blueprint", "", "boundary|milestone|gigantic", "这座城市最近制定了一系列战略，勾画出城市发展的蓝图。", "看到 mapping out（勾画、规划）就想起图纸。blueprint 原指蓝图，这里指发展规划，记住 a blueprint for development。"],
+          ["Research laboratories could ___ environmental conditions surrounding historical sites to help researchers with their cultural heritage protection endeavors.", "simulate", "", "ascend|vibrate|inflict", "研究实验室可以模拟历史遗址周围的环境条件，帮助研究人员开展文化遗产保护工作。", "想象在实验室里重现遗址周围的温度和湿度。simulate 表示“模拟”，记住 simulate environmental conditions。could 后用原形。"],
+          ["My phone ___ in my pocket while I was walking around the mall.", "vibrated", "vibrate", "ascended|inflicted|embodied", "我在商场里逛的时候，口袋里的手机震动了。", "手机在口袋里嗡嗡响，想到 vibrate（震动）。was walking 交代当时的背景，手机震动用过去式 vibrated。"],
+          ["This meeting proved to be a very important ___ for the development of the program.", "milestone", "", "boundary|halt|gigantic", "事实证明，这次会议是该项目发展过程中的一个重要里程碑。", "mile 是英里，stone 是石头。路边的里程碑标记走了多远，milestone 引申为发展中的重要节点。"],
+          ["The drought has ___ a direct agricultural economic loss of 952 million dollars in that area.", "inflicted", "inflict", "simulated|halted|ascended", "这场干旱给该地区造成了 9.52 亿美元的农业直接经济损失。", "看到 drought 和 loss，想到灾害造成损失。inflict 表示“造成伤害或损失”，has 后用过去分词 inflicted。"],
+          ["Many men of letters have ___ Lushan Mountain, a mountain of immense cultural significance, and produced more than 16,000 poems and verses.", "ascended", "ascend", "vibrated|inflicted|simulated", "许多文人登上了具有深厚文化意义的庐山，创作了超过 16,000 首诗作。", "看到 Mountain 就想到登山。ascend 表示“攀登、上升”，have 后填 ascended，与 produced 并列。men of letters 指文人。"],
+          ["This program is designed to blur the ___ between school and work by pairing traditional technical skills training with real-world work experiences.", "boundary", "", "blueprint|milestone|halt", "这个项目把传统技术技能培训与实际工作体验结合起来，旨在淡化学校与工作之间的界限。", "blur 是“使模糊”，between 指两个领域之间。记住 blur the boundary between A and B（模糊 A 与 B 的界限）。"],
+          ["The ___ waves are awe-inspiring, reaching the height of a 10-story building.", "gigantic", "", "boundary|simulate|ascend", "巨浪高达十层楼，令人震撼。", "十层楼高的浪，想到巨人 giant。gigantic 意为“巨大的”，用来形容 waves。"],
+          ["The patterns found on folk art and their symbolic meanings ___ values which have evolved over a long time.", "embody", "", "ascend|vibrate|halt", "民间艺术中的图案及其象征意义体现了长期演变而来的价值观。", "抽象的价值观通过具体图案表现出来。embody 是“体现”，记住 embody values。主语是图案和象征意义，动词用原形。"]
+        ]
+      },
+      {
+        number: 4, title: "构词填空",
+        items: [
+          ["Hua Tuo was a(n) ___ Chinese physician who lived during the late Eastern Han Dynasty.", "legendary", "", "momentary|disciplinary|precautionary", "华佗是生活在东汉末年的中国传奇名医。", "legend 是“传奇”，加 -ary 得到 legendary（传奇般的）。看到华佗就联想 a legendary physician。"],
+          ["Economic theory suggests that in the presence of rising uncertainty, households can increase their savings for ___ purposes.", "precautionary", "", "disciplinary|legendary|momentary", "经济理论认为，面对日益增加的不确定性，家庭可以增加储蓄以备不时之需。", "未来不确定，先存钱防备。precaution 是“预防措施”，加 -ary 得到 precautionary，记住 for precautionary purposes（出于预防目的）。"],
+          ["Nothing has overwhelmed me so much with its ___ as the boundless ocean.", "immensity", "", "sincerity|adversity|momentary", "没有什么能像无边无际的大海那样，以其浩瀚让我如此震撼。", "boundless 是“无边无际的”。immense 表示“巨大的”，去掉词尾 e 加 -ity，得到 immensity（浩瀚、巨大）。"],
+          ["Nobody can deny that trust and ___ are important in a relationship.", "sincerity", "", "adversity|immensity|legendary", "没有人能否认，信任和真诚在人际关系中很重要。", "信任与真诚常常相伴。sincere 是“真诚的”，去掉词尾 e 加 -ity，得到名词 sincerity，与 trust 并列。"],
+          ["Her fear was only ___; it soon passed when her family came home and told her that everything was all right.", "momentary", "", "disciplinary|precautionary|legendary", "她的恐惧只是短暂的。家人回到家告诉她一切都好，她很快就不再害怕了。", "it soon passed 提示持续时间很短。moment 是“片刻”，加 -ary 得到 momentary（短暂的）。"],
+          ["Perhaps he would receive ___ punishment because he had disobeyed an order.", "disciplinary", "", "precautionary|momentary|legendary", "他违抗了命令，或许会受到纪律处分。", "违抗命令就可能受到纪律处分。discipline 是“纪律”，记住 disciplinary punishment（纪律处分）。"],
+          ["She had overcome many personal ___ which prepared her to be an awesome motivational speaker.", "adversities", "adversity", "immensities|sincerities|legendary", "她克服了许多个人生活中的逆境，这些经历让她具备了成为出色励志演说家的条件。", "overcome 是“克服”，adversity 是“逆境、困境”。many 后用复数，把词尾 y 改成 ies，写成 adversities。"]
+        ]
+      },
+      {
+        number: 5, title: "选词填空",
+        items: [
+          ["This development marked a(n) ___ in China’s research on man-made satellite.", "milestone", "", "fingerprint|abolition|blueprint", "这一进展标志着中国人造卫星研究的一个里程碑。", "看到 marked 就联想 mark a milestone in（标志着……的一个里程碑）。前文说的是中国成功发射第一颗卫星。"],
+          ["The 1980s was a period of ___ growth for Chinese space technology.", "soaring", "", "hasty|designated|docked", "20 世纪 80 年代是中国航天技术飞速发展的时期。", "soar 表示“高飞、猛增”。想象火箭直冲云霄，soaring growth 就是飞速增长。"],
+          ["In 1992, the Chinese government created a(n) ___ and decided to implement its manned space program, which laid claim to being the largest and most technically complex ④ ﹍﹍﹍ of China’s space exploration in the late 20th century and early 21st century.", "blueprint", "", "abolition|milestone|fingerprint", "1992 年，中国政府制定了蓝图，决定实施载人航天计划。这项计划堪称 20 世纪末至 21 世纪初中国太空探索中规模最大、技术最复杂的工程。", "先制定规划，再实施计划。看到 created 和 implement，想起 blueprint（蓝图、总体规划）。"],
+          ["In 1992, the Chinese government created a(n) ③ ﹍﹍﹍ and decided to implement its manned space program, which laid claim to being the largest and most technically complex ___ of China’s space exploration in the late 20th century and early 21st century.", "endeavor", "", "fingerprint|abolition|trigger", "1992 年，中国政府制定了蓝图，决定实施载人航天计划。这项计划堪称 20 世纪末至 21 世纪初中国太空探索中规模最大、技术最复杂的工程。", "largest 和 most technically complex 描述的是一项艰巨的事业。endeavor 指需要付出努力的事业或尝试，联想 space exploration。"],
+          ["In October 2003, the Shenzhou-5 manned spaceship ___ into space and sent the first Chinese astronaut into orbit.", "ascended", "", "docked|designated|transcended", "2003 年 10 月，神舟五号载人飞船升入太空，将中国第一位航天员送入轨道。", "看到 into space，就想象飞船向上升空。ascend 表示“上升”，与 sent 并列，用过去式 ascended。"],
+          ["On October 16, 2021, Shenzhou-13 was launched and entered its ___ orbit successfully.", "designated", "", "hasty|docked|pushing", "2021 年 10 月 16 日，神舟十三号发射升空，成功进入预定轨道。", "轨道事先已经指定。designate 是“指定”，designated 修饰 orbit，记住 designated orbit（预定轨道）。"],
+          ["After entering its orbit, the spaceship was ___ with the Tianhe core module.", "docked", "", "designated|ascended|transcended", "进入轨道后，飞船与天和核心舱完成了对接。", "想象飞船像船靠码头一样与核心舱接合。dock with 表示“与……对接”，这里是 was docked with。"],
+          ["China now is ___ forward with its deep space exploration, and aims to contribute its wisdom to utilizing (利用) the outer space peacefully.", "pushing", "", "soaring|designated|docked", "中国目前正在推进深空探测，致力于为和平利用外层空间贡献中国智慧。", "看到 forward with，想到推动工作向前。push forward with 表示“推进”，is 后填 pushing。"],
+          ["The achievements of China’s space exploration will ___ the interest of more young people who are willing to devote themselves to the ⑩ ﹍﹍﹍ cause.", "trigger", "", "simulate|ascended|pushing", "中国太空探索取得的成就将激发更多年轻人的兴趣，他们愿意献身于这项崇高的事业。", "trigger 原指扳机，扣动扳机就引发动作。trigger interest 表示“激发兴趣”，will 后接原形。"],
+          ["The achievements of China’s space exploration will ⑨ ﹍﹍﹍ the interest of more young people who are willing to devote themselves to the ___ cause.", "lofty", "", "hasty|docked|soaring", "中国太空探索取得的成就将激发更多年轻人的兴趣，他们愿意献身于这项崇高的事业。", "devote themselves to 表示“献身于”。lofty 原指高耸的，这里引申为“崇高的”，记住 a lofty cause。"]
+        ]
+      },
+      {
+        number: 6, title: "短语填空",
+        items: [
+          ["To help you better deal with your studies and life abroad, we advise you to ___ the local culture.", "immerse yourself in", "immerse oneself in", "rip through|trigger off|grit your teeth", "为了帮助你更好地适应国外的学习和生活，我们建议你深入体验当地文化。", "想象把自己浸入当地文化中。immerse oneself in 表示“沉浸于”，这里是 advise you to，所以用 yourself。"],
+          ["With the further development of contemporary historians’ research, a number of new academic views have been put forth and have ___ a series of controversies among researchers.", "triggered off", "trigger off", "ripped through|made use of|owed a debt to", "随着当代历史学家研究的进一步深入，许多新的学术观点被提出，并在研究人员中引发了一系列争论。", "新观点引发争论，记住 trigger off a series of controversies。have 后接过去分词 triggered，与第 5 大题的 trigger interest 一起记。"],
+          ["The government has called on large companies to make comprehensive e-commerce platforms available ___ people in rural areas.", "for the benefit of", "", "make use of|owe a debt to|be overwhelmed by", "政府呼吁大型企业提供综合电子商务平台，让农村地区的居民受益。", "看到 people in rural areas，想一想平台为谁服务。for the benefit of 表示“为了……的利益、让……受益”。"],
+          ["We ___ teachers like Willa, who dedicate their lives to helping our children become better – not only at learning but also at living a full and meaningful life.", "owe a debt to", "", "rip through|trigger off|grit our teeth", "我们应当感谢像薇拉这样的老师。他们毕生致力于帮助孩子们进步，既让孩子学得更好，也帮助他们过上充实而有意义的生活。", "debt 是“债”，这里指人情。老师付出了心血，我们欠他们一份情。owe a debt to 表示“感激、受惠于”。"],
+          ["Rescue workers continued their efforts to free the miners trapped underground after an explosion ___ a gold mine near the town.", "ripped through", "rip through", "triggered off|made use of|owed a debt to", "镇附近的一座金矿发生猛烈爆炸后，救援人员继续努力营救被困井下的矿工。", "想象爆炸冲击波席卷矿井。rip through 表示“猛烈地席卷、摧毁”，过去式双写 p，填 ripped through。"],
+          ["Sometimes in life, you just have to ___ and do what you have to do to protect the ones you love.", "grit your teeth", "grit one’s teeth", "make use of|owe a debt to|trigger off", "生活中有时你只能咬紧牙关，做必须做的事，保护你所爱的人。", "面对困难咬紧牙关坚持下去。grit one’s teeth 就是“咬紧牙关”，主语是 you，填 your。"],
+          ["Almost half of all users surveyed said that they ___ the sheer number of apps currently available.", "were overwhelmed by", "be overwhelmed by", "owed a debt to|ripped through|triggered off", "在受访用户中，近一半的人表示，现有应用程序的数量之多让他们不知所措。", "sheer number 强调数量惊人。be overwhelmed by 表示“因……而不知所措”，主语是 they，叙述过去的调查结果，用 were。"],
+          ["Soil management, rainwater harvesting, and proper storage of water all affect how efficiently farmers ___ water resources.", "make use of", "", "rip through|trigger off|owe a debt to", "土壤管理、雨水收集和妥善储水都会影响农民利用水资源的效率。", "how efficiently 问的是利用效率。make use of 表示“利用”，记住 make use of water resources（利用水资源）。"]
+        ]
+      }
+    ]
+  }
 ];
