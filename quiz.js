@@ -67,11 +67,17 @@ function render(summary = false) {
     byId("review").hidden = correct === count;
     return;
   }
-  byId("label").textContent = "第 " + item.number + " 大题 · " + item.title + " · 第 " + item.index + " 空";
-  const [before, after] = item.sentence.split("___");
-  const blank = document.createElement("span");
-  blank.setAttribute("aria-label", "blank");
-  byId("sentence").replaceChildren(before, blank, after);
+  const parts = item.sentence.split("___");
+  const paired = parts.length === 3;
+  const label = paired ? "题 · 两空一组" : "空";
+  byId("label").textContent = "第 " + item.number + " 大题 · " + item.title + " · 第 " + item.index + " " + label;
+  const sentence = byId("sentence");
+  sentence.replaceChildren(parts[0]);
+  for (const part of parts.slice(1)) {
+    const blank = document.createElement("span");
+    blank.setAttribute("aria-label", "blank");
+    sentence.append(blank, part);
+  }
   const options = byId("options");
   options.replaceChildren();
   const position = (current * 3 + Math.floor(current / 3) + 1) % 4;

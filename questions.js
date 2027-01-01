@@ -121,5 +121,68 @@ const units = [{
         ]
       }
     ]
+  },
+  {
+    number: 3,
+    title: "Travel and creativity",
+    groups: [
+      {
+        number: 3, title: "词汇填空",
+        items: [
+          ["Thanks to its nine-year ___ education, China has one of the highest literacy rates in the world, which is a great achievement.", "compulsory", "", "stubborn|globalize|ambiguity", "得益于九年义务教育，中国的识字率位居世界前列，这是了不起的成就。", "看到 nine-year 和 education 就想起“九年义务教育”。compulsory 意为“强制的、义务的”，整组记 nine-year compulsory education。"],
+          ["He has been ___ leaving the studio for some time and will be moving on to “new adventures”.", "contemplating", "contemplate", "loosening|clustering|offsetting", "他考虑离开工作室已有一段时间，接下来将去开启“新的冒险”。", "contemplate doing 表示“考虑做某事”。has been 和 for some time 提示持续了一段时间，去掉词尾 e 加 -ing，写成 contemplating。"],
+          ["Standards should be ___ to include more people in more types of jobs to increase diversity.", "loosened", "loosen", "offset|groaned|clustered", "应该放宽标准，让更多的人能够从事更多种类的工作，从而增加多样性。", "想让更多人入选，就把门槛放宽。loose 是“松的”，loosen 是“放宽”。should be 后用过去分词 loosened。"],
+          ["In the 1970s, the firm was restructured to ___ the business and pursue new areas of growth.", "globalize", "", "groan|cluster|offset", "20 世纪 70 年代，这家公司进行了重组，以推动业务全球化并寻求新的增长领域。", "globe 是地球，global 是全球的，加 -ize 表示“使全球化”。记住 globalize the business，和 pursue 并列用原形。"],
+          ["However, your current losses should soon be ___ by gains – the fund will produce a positive return of 11.6 percent over a nine-month period.", "offset", "", "loosened|clustered|contemplated", "不过，你目前的亏损应该很快就会被收益抵消。这只基金将在九个月内取得 11.6% 的正回报。", "把 losses 和 gains 想成天平两端，收益抵消亏损。记住 be offset by。offset 的过去式和过去分词仍是 offset。"],
+          ["She pushed herself up into a sitting position to look around but immediately ___ in pain and fell back onto the blanket.", "groaned", "groan", "clustered|loosened|globalized", "她撑起身子坐起来想看看四周，却立刻痛得呻吟起来，又倒回了毯子上。", "看到 in pain，想象疼得哼出声。groan in pain 是“痛苦地呻吟”。与 pushed、fell 并列，填过去式 groaned。"],
+          ["My mom was very ___ and unwilling to accept advice, but she became softer and nicer after reading this book.", "stubborn", "", "compulsory|ambiguity|drawback", "我妈妈以前很固执，不愿接受建议，但读完这本书后，她变得更温和、更友善了。", "unwilling to accept advice 解释了前面的性格。别人怎么劝也不听，就想到 stubborn（固执的）。"],
+          ["On weekends, the school parking lot is almost empty except that a few cars ___ near the entrance.", "cluster", "", "contemplate|offset|globalize", "周末，学校停车场几乎空无一车，只有几辆车聚集在入口附近。", "想象空停车场里几辆车挤在一处。cluster 作动词表示“聚集”，主语 a few cars 是复数，用原形。"],
+          ["In the photographer’s finest pictures there is also a degree of ___, which allows them to be interpreted in a variety of ways.", "ambiguity", "", "drawback|cluster|stubborn", "这位摄影师最出色的照片也带有一定的模糊性，让人可以从不同角度解读。", "一张照片可以有多种解读，说明含义不唯一。ambiguous 是“含义不明确的”，a degree of 后接名词 ambiguity（多义性）。"],
+          ["The chief ___ to farming in these districts is the considerable proportion of stony ground.", "drawback", "", "ambiguity|cluster|compulsory", "在这些地区耕种的主要障碍是多石的土地占了相当大的比例。", "石头多，耕种就困难。drawback 表示“缺点、不利因素”，记住 the chief drawback to doing something。"]
+        ]
+      },
+      {
+        number: 4, title: "构词填空",
+        items: [
+          ["Despite the tougher trading conditions I am pleased to report that our company has yet again had a(n) ___ year.", "profitable", "", "attributable|negotiable|distinguishable", "尽管贸易环境更加严峻，我很高兴地宣布，我们公司又度过了一个盈利的年度。", "贸易条件变差，报喜的原因是公司仍赚了钱。profit 是利润，profitable 是“有盈利的”，记住 a profitable year。"],
+          ["We must take a deeper look at life and never ___ ourselves by undeserving guilt.", "victimize", "", "memorize|visualize|stabilize", "我们必须更深入地审视生活，绝不能让自己因不该有的内疚而受苦。", "victim 是受害者，加 -ize 变成“使受害”。victimize ourselves 就是让自己受苦，想象因无端自责而伤害自己。"],
+          ["The company may be reluctant to deviate too far from the basic terms of this agreement, but there are a number of things which are ___.", "negotiable", "", "attributable|profitable|respectable", "公司可能不愿过多偏离这份协议的基本条款，但仍有不少事项可以协商。", "看到 agreement 和 terms，想到谈条款。negotiate 是“协商”，negotiable 是“可协商的”。but 提示仍有商量余地。"],
+          ["Close your eyes and try to ___ that object in your mind, seeing it in precisely the same detail as before.", "visualize", "", "stabilize|victimize|negotiable", "闭上眼睛，试着在脑海中想象那个物体，像之前一样清楚地看到它的每个细节。", "闭眼也能在脑海里看见画面。visual 是“视觉的”，visualize 是“在脑海中想象”，线索是 seeing it。"],
+          ["It is not possible to determine from raw data just how many accidents were directly ___ to excessive speed.", "attributable", "", "negotiable|profitable|respectable", "仅凭原始数据，无法确定究竟有多少起事故是直接由超速造成的。", "看到事故和超速，想起因果关系。be attributable to 表示“可归因于”，to 后面接原因。"],
+          ["If you continue to be hard-working and honest in word and deed, you will become ___ members of society.", "respectable", "", "negotiable|attributable|profitable", "如果你们继续努力工作，在言行上保持诚实，就会成为受人尊敬的社会成员。", "勤奋、言行诚实，值得尊敬。respect 加 -able 得到 respectable（值得尊敬的），用来修饰 members。"],
+          ["China will take more active measures to ___ the country’s economic and social development.", "stabilize", "", "memorize|victimize|visualize", "中国将采取更加积极的措施，稳定国家的经济和社会发展。", "stable 是“稳定的”，stabilize 是“使稳定”。记住 take measures to stabilize（采取措施稳定……）。"],
+          ["These towns will hang up ___ new welcome signs in the hope of capturing the attention of visitors, giving them a reason to stop and explore the district.", "distinguishable", "", "negotiable|attributable|profitable", "这些城镇将挂起易于辨认的新欢迎标牌，希望吸引游客的注意，让他们愿意停下来探索这一地区。", "要吸引游客，标牌得容易辨认。distinguish 是“辨别”，加 -able 得到 distinguishable（可辨认的）。"],
+          ["The director pushed the actors and actresses to have all their lines ___ within one week.", "memorized", "memorize", "stabilized|victimized|visualized", "导演督促男女演员在一周内背熟所有台词。", "演员要背台词，记住 memorize lines。这里是 have + 宾语 + 过去分词，表示让所有台词都被记住，填 memorized。"]
+        ]
+      },
+      {
+        number: 5, title: "选词填空",
+        items: [
+          ["Staying away from the ___ things of daily life and exploring a new place can have a remarkably positive impact on your emotional well-being and your ② ﹍﹍﹍ powers.", "trivial", "", "tropical|denoting|luncheon", "远离日常生活中的琐事，探索一个新地方，能对你的情绪健康和认知能力产生显著的积极影响。", "看到 things of daily life，想起每天的小事。trivial 是“琐碎的、不重要的”，记住 trivial things（日常琐事）。"],
+          ["Staying away from the ① ﹍﹍﹍ things of daily life and exploring a new place can have a remarkably positive impact on your emotional well-being and your ___ powers.", "cognitive", "", "tropical|trivial|embracing", "远离日常生活中的琐事，探索一个新地方，能对你的情绪健康和认知能力产生显著的积极影响。", "powers 在这里指能力。cognitive 与思考、理解和记忆有关，记住 cognitive powers（认知能力）。"],
+          ["First, changing your daily routine, for example, taking a trip to a nearby town on a weekend day, can help ___ your mind and deal with the daily ④ ﹍﹍﹍.", "console", "", "endows|offsets|denoting", "首先，改变日常安排，比如周末抽一天去附近的小镇走走，可以帮助你舒缓心情，应对日常烦恼。", "想象周末出门散心。console 是“安慰、抚慰”，console your mind 指安抚心绪。help 后可接动词原形。"],
+          ["First, changing your daily routine, for example, taking a trip to a nearby town on a weekend day, can help ③ ﹍﹍﹍ your mind and deal with the daily ___.", "annoyances", "", "luncheon|positivity|recipe", "首先，改变日常安排，比如周末抽一天去附近的小镇走走，可以帮助你舒缓心情，应对日常烦恼。", "deal with 表示“应对”。annoy 是“使烦恼”，annoyance 指烦心事。记住 daily annoyances（日常烦恼）。"],
+          ["Getting to know a new destination by ___ the great outdoors can boost energy levels and improve your mood.", "embracing", "", "immerse|loosen|endows", "通过亲近大自然来了解一个新的旅行目的地，可以让你精力更充沛，心情更好。", "想象张开双臂拥抱大自然。embrace the great outdoors 意为“亲近大自然”，介词 by 后用动名词 embracing。"],
+          ["Whether you venture abroad or simply to the next town over, a trip away from home can help enhance your ___ and reveal a world of possibilities beyond your daily perspective.", "positivity", "", "luncheon|annoyances|recipe", "无论你是远赴国外还是只去邻近的小镇，离家旅行都能帮助你变得更积极乐观，让你看到日常视野之外的种种可能。", "看到 enhance your 和 a world of possibilities，想到更积极的心态。positive 是“积极的”，positivity 是“积极乐观的态度”。"],
+          ["Something as simple as learning a new ___ or changing the way you spend your downtime can have a dramatic effect on your well-being.", "recipe", "", "positivity|annoyances|nuances", "哪怕只是学一道新菜的做法，或换一种方式度过闲暇时光，也能对你的身心健康产生显著影响。", "想象照着食谱学做新菜。recipe 是“食谱、烹饪方法”，记住 learn a new recipe。a 后接单数可数名词。"],
+          ["It’s been proven that new experiences – particularly ones that allow you to ___ yourself in a different culture – improve the performance of your brain, ⑨ ﹍﹍﹍ the restrictions, and increase creativity.", "immerse", "", "loosen|console|endows", "事实证明，新的体验，尤其是让你沉浸在不同文化中的体验，能改善大脑表现、减少束缚并增强创造力。", "看到 yourself in 就想起 immerse yourself in（使自己沉浸于）。allow you to 后接原形 immerse，与第 1 单元的 be immersed in 对照记。"],
+          ["It’s been proven that new experiences – particularly ones that allow you to ⑧ ﹍﹍﹍ yourself in a different culture – improve the performance of your brain, ___ the restrictions, and increase creativity.", "loosen", "", "immerse|console|offsets", "事实证明，新的体验，尤其是让你沉浸在不同文化中的体验，能改善大脑表现、减少束缚并增强创造力。", "把 restrictions 想成束缚你的绳子，松开绳子就是 loosen the restrictions（放宽限制）。与 improve、increase 并列，用原形。"],
+          ["Evidently, travel itself ___ you with the freedom to do what you love, to rest, and to try something new.", "endows", "", "offsets|immerse|console", "显然，旅行本身赋予你自由，让你可以做自己喜欢的事、休息，也可以尝试新事物。", "看到 you with the freedom，联想 endow somebody with something（赋予某人某物）。travel itself 是单数，填 endows。"]
+        ]
+      },
+      {
+        number: 6, title: "短语填空",
+        items: [
+          ["They should be more patient, and willing to ___ something less than their dream job at first.", "settle for", "", "mingle with|make up for|on sale", "他们应该更有耐心，起初也要愿意退而求其次，接受一份不如理想工作那么好的工作。", "看到 less than their dream job，想到暂时接受次优选择。settle for 表示“勉强接受、退而求其次”。"],
+          ["The situations these explorers face are various, sometimes unpredictable, and ___, challenging.", "more often than not", "", "on sale|mingle with|make up for", "这些探险者面对的情况多种多样，有时难以预测，而且往往很有挑战性。", "sometimes 表示有时，more often than not 表示“多半、往往”。字面意思是发生的次数比不发生的次数多。"],
+          ["As the voyage progressed, the soft, sweet tropical air ___ the fresh smell of the sea and gave the crew a delightful experience of ocean travel.", "mingled with", "mingle with", "settled for|made up for|was open to", "随着航程推进，柔和而香甜的热带空气与清新的海洋气息交融在一起，给船员们带来愉快的海上旅行体验。", "两种气味混在一起，记住 mingle with（与……混合）。与 gave 并列，mingle 变为过去式 mingled。"],
+          ["I bought too much milk so I ___ her my extra gallons ___ her bread.", "traded … for", "trade … for", "endowed … with|settled … for|made … up for", "我买了太多牛奶，于是用多出来的几加仑牛奶换了她的面包。", "记住 trade somebody A for B（用 A 跟某人换 B）。给出去的是牛奶，换回来的是面包。bought 提示过去时，第一空填 traded，第二空填 for。"],
+          ["You should learn to time your purchases so that you can buy the products when they’re ___ and save money.", "on sale", "", "open to|along with|more often than not", "你应该学会把握购物时机，这样就能在商品打折时购买，省下钱来。", "看到 save money，想到趁打折买。on sale 在这里表示“降价出售”，记住 buy something on sale。"],
+          ["You need to let them know that you ___ their ideas and that you will do what it takes to get things done.", "are open to", "be open to", "are on sale|mingle with|make up for", "你需要让他们知道，你愿意接受他们的想法，也会尽一切必要的努力把事情办好。", "对别人的想法敞开大门，就是 be open to their ideas（愿意接受他们的想法）。主语是 you，be 变成 are。"],
+          ["Herbs have been used for centuries to ___ a whole range of foods ___ subtle flavors.", "endow … with", "", "trade … for|make … up for|settle … for", "几个世纪以来，人们一直用香草为各种食物增添细腻的风味。", "记住 endow A with B（赋予 A 以 B）。食物是 A，细腻的风味是 B。to 后接动词原形，第一空填 endow，第二空填 with。"],
+          ["The new research indicates that doing enough exercise could ___ some of the unhealthy impacts of bad sleep.", "make up for", "", "settle for|mingle with|be open to", "这项新研究表明，充分锻炼可能弥补睡眠不佳对健康造成的部分不良影响。", "想象用运动补回睡眠不足带来的损失。make up for 表示“弥补、补偿”，could 后接原形。"]
+        ]
+      }
+    ]
   }
 ];
