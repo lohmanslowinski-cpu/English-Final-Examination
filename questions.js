@@ -311,4 +311,66 @@ const units = [{
       }
     ]
   }
+,
+  {
+    number: 6,
+    title: "The economy: power behind everyday life",
+    groups: [
+      {
+        number: 3, title: "词汇填空",
+        items: [
+          ["When you ___ clothes, you not only free up room in your closet but also help people in need.", "donate", "", "reclaim|resolve|comply", "当你捐赠衣物时，不仅能腾出衣柜里的空间，还能帮助有需要的人。", "衣柜腾出空间，别人也能得到帮助，想到把衣服捐出去。donate 表示“捐赠”，记住 donate clothes。"],
+          ["The young man watched his financial life ___ downward just when he thought he had overcome the obstacles which had dominated his past.", "spiral", "", "originate|comply|donate", "就在这个年轻人以为自己已经克服了过去一直困扰他的种种障碍时，他却眼看着自己的财务状况不断恶化。", "想象螺旋线一路向下。spiral downward 表示“不断恶化”。watch + 宾语 + 动词原形表示目睹整个过程，所以 watched 后面这里用 spiral。"],
+          ["Setbacks are the things in life that test your ___ to achieve your goals.", "resolve", "", "harassment|subsistence|lay-off", "生活中的挫折会考验你实现目标的决心。", "遇到挫折还想不想坚持？这里 resolve 是名词，表示“决心”。记住 test your resolve（考验你的决心）。"],
+          ["The company was reportedly going bankrupt and this would result in ___ of thousands of employees.", "lay-offs", "lay-off", "harassment|subsistence|resolve", "据报道，这家公司即将破产，这将导致数千名员工被裁员。", "公司破产，员工失去工作。lay off 是“裁员”，名词写作 lay-off。涉及数千名员工，按课本用复数 lay-offs。"],
+          ["She has always lived a life of wealth and doesn’t understand that many things she is used to are unimaginable luxuries to people on ___ wages.", "subsistence", "", "harassment|resolve|lay-off", "她一直过着富裕的生活，无法理解她习以为常的许多东西，对那些靠仅够维持生计的工资生活的人来说，都是难以想象的奢侈品。", "把 wealth 和 luxuries 与只能勉强维持生活的收入对照起来。subsistence 指“基本生计”，记住 subsistence wages（仅够糊口的工资）。"],
+          ["The social media giant has announced that it is to roll out new tools to protect its users from ___ or unwanted contact from other people.", "harassment", "", "subsistence|lay-offs|resolve", "这家社交媒体巨头宣布将推出新工具，保护用户免受骚扰或他人不受欢迎的接触。", "unwanted contact 提示对方的接触令人困扰。harass 是“骚扰”，加 -ment 构成名词 harassment。记住 protect someone from harassment。"],
+          ["Our practices should ___ with the local rules so that we can better adapt to the local community.", "comply", "", "originate|donate|reclaim", "我们的做法应该遵守当地规则，这样才能更好地适应当地社区。", "看到 with the local rules 就想起 comply with（遵守、依从）。should 后面用原形 comply。"],
+          ["Though she lost the title of female world swimming champion last year, she ___ it this year when she gave it all she could.", "reclaimed", "reclaim", "donated|expired|originated", "尽管她去年失去了女子游泳世界冠军头衔，今年她全力以赴，重新夺回了这一头衔。", "去年失去，今年夺回。re- 表示“再次”，reclaim 表示“夺回”。it 指冠军头衔，与 gave 的过去时呼应，用 reclaimed。"],
+          ["As a healthy drink that ___ in China and has become popular around the world, tea serves as a cultural ambassador for the nation.", "originated", "originate", "expired|spiraled|complied", "茶是一种起源于中国、如今风靡世界的健康饮品，充当着中国的文化大使。", "origin 是“起源”，originate in 表示“起源于某地”。茶的起源是过去的事，所以用 originated。"],
+          ["Drivers do not need to apply to renew their license until they receive a reminder before their extension ___.", "expires", "expire", "complies|donates|reclaims", "驾驶员在延期即将到期、收到提醒之前，无须申请换领驾驶证。", "renew 表示“续期”，expire 表示“到期”。before 引导的时间状语从句用一般现在时，主语 extension 是单数，填 expires。"]
+        ]
+      },
+      {
+        number: 4, title: "构词填空",
+        items: [
+          ["Through years of service, the ___ of experience and knowledge was invaluable to the agency.", "accumulation", "", "accusation|assassination|exhaustion", "经过多年的服务，积累起来的经验和知识对该机构来说极为宝贵。", "years of service 提示经验和知识一点点积累。accumulate 是“积累”，名词为 accumulation，记住 the accumulation of experience。"],
+          ["The village was divided into two groups: those who wanted him cleared of the crime and those who wanted the ___ against him proven to be true.", "accusations", "accusation", "calculations|assassinations|accumulations", "村里的人分成两派，一派希望他洗清罪名，另一派希望证实对他的指控属实。", "看到 crime 和 against him，想到对他的指控。accuse 是“指控”，名词为 accusation。记住课本里的复数搭配 accusations against him。"],
+          ["As the boys grow to ___, they are encouraged to learn important lessons about each other, their fathers, and themselves.", "manhood", "", "falsehood|exhaustion|accusation", "随着这些男孩长大成人，人们鼓励他们加深对彼此、父亲和自身的了解，从中获得重要的人生启示。", "boys 长成 men。man 加 -hood 得到 manhood，指成年男子阶段。可以和 childhood（童年）一起记。"],
+          ["We have made some ___ within our own organization and found the method was not really a practical way of recovering the heat energy.", "calculations", "calculation", "accusations|assassinations|falsehoods", "我们在本机构内部做了一些计算，发现这个方法其实并不是回收热能的可行办法。", "先计算，再判断方案是否可行。calculate 变为名词 calculation，记住 make some calculations（做一些计算）。"],
+          ["After days of hunger and ___, the two puppies found one of our feeding stations and made it their new home.", "exhaustion", "", "manhood|falsehood|calculation", "在挨饿、疲惫了好几天之后，两只小狗找到了我们的一个喂食站，并把那里当成了新家。", "想象小狗又饿又累。exhaust 表示“使精疲力竭”，名词 exhaustion 指极度疲劳，与 hunger 并列。"],
+          ["The proposed plan is designed to support the crackdown (严厉打击) against drug dealers, which was launched by the government after the ___ of the president.", "assassination", "", "calculation|accumulation|manhood", "这项拟议中的计划旨在支持政府在总统遇刺后发起的严厉打击毒贩的行动。", "看到 president 和政府随后采取的打击行动，联想到总统遇刺。assassinate 是“暗杀”，名词为 assassination。"],
+          ["It is difficult to imagine a world without common sense and the distinction between truth and ___.", "falsehood", "", "manhood|exhaustion|accumulation", "很难想象一个缺乏常识、无法区分真与假的世界。", "truth 是“真实”，与之相对的是“虚假”。false 加 -hood 得到 falsehood，记住 truth and falsehood（真与假）。"]
+        ]
+      },
+      {
+        number: 5, title: "选词填空",
+        items: [
+          ["Many young people refuse to ___ with the traditional wisdom.", "comply", "", "repay|boost|embody", "许多年轻人不愿遵循传统观念。", "看到 with 就想起 comply with（遵循、遵守）。refuse to do 表示“不愿做某事”，所以用原形 comply。"],
+          ["According to a recent report, China’s household savings rate has ___ in recent years.", "tumbled", "", "tempted|repay|boost", "根据最近的一份报告，近年来中国的家庭储蓄率大幅下降。", "想象储蓄率曲线突然向下跌。tumble 表示“急剧下降”，has 和 in recent years 提示现在完成时，填 tumbled。"],
+          ["The younger generation is more willing to spend money on fine food, tourism, gymnasium and fitness ___, and high-tech products.", "sessions", "", "mortgages|confessions|postage", "年轻一代更愿意在美食、旅游、健身房健身课程和高科技产品上花钱。", "session 指一段专门进行某项活动的时间。把 fitness sessions 记成“一次次健身训练”，看到 gymnasium 就想到健身课。"],
+          ["Some of them spend all their salary by the end of each month, with part of the salary used to ___ loans.", "repay", "", "comply|embody|relay", "他们中有些人每到月底就把工资花光了，其中一部分工资用来偿还贷款。", "pay 是“支付”，re- 在这里表示“回去”。把借来的钱还回去就是 repay，记住 repay loans（偿还贷款）。"],
+          ["Unlike ___, they don’t require guarantees (抵押品).", "mortgages", "", "sessions|confessions|postage", "与抵押贷款不同，这些消费信贷服务不要求提供抵押品。", "看到括号里的“抵押品”，联想 mortgage（抵押贷款）。Unlike 引出对比，课本用复数 mortgages 泛指这类贷款。"],
+          ["The services have quickly become popular with the younger generation, who are also the main force for mobile payment, and are willing to ___ new technology and financial products.", "embrace", "", "repay|comply|embody", "这些服务很快受到年轻一代的欢迎。他们也是移动支付的主力军，愿意接受新技术和新金融产品。", "embrace 原意是“拥抱”。想象张开双臂迎接新科技，记住 embrace new technology（欣然接受新技术）。"],
+          ["Generally, consumption on credit can be ___ to the development of the financial and retail sectors, and will eventually ⑧ ﹍﹍﹍ economic growth.", "beneficial", "", "burdensome|artificial|tempted", "一般来说，信贷消费有利于金融业和零售业的发展，最终会促进经济增长。", "看到 be 和 to，联想 be beneficial to（对……有益）。benefit 是“好处”，beneficial 是“有益的”。"],
+          ["Generally, consumption on credit can be ⑦ ﹍﹍﹍ to the development of the financial and retail sectors, and will eventually ___ economic growth.", "boost", "", "comply|repay|relay", "一般来说，信贷消费有利于金融业和零售业的发展，最终会促进经济增长。", "看到 economic growth 就想起 boost economic growth（促进经济增长）。boost 有“向上推一把”的意思，will 后用原形。"],
+          ["However, to ensure the healthy development of consumer finance, it is important for financial institutions to manage the default (违约) risks, especially for people who have ___ debts and may have difficulty in repaying their loans.", "burdensome", "", "artificial|beneficial|tempted", "不过，为了确保消费金融健康发展，金融机构必须重视违约风险管理，尤其是对债务负担沉重、可能难以偿还贷款的人。", "difficulty in repaying 提示还款困难。burden 是“负担”，burdensome 表示“负担沉重的”，记住 burdensome debts。"],
+          ["It is also important to educate young people about the importance of maintaining a good credit record, especially for those easily ___ by compulsive buying.", "tempted", "", "tumbled|beneficial|artificial", "还应教育年轻人认识到保持良好信用记录的重要性，尤其是那些容易受诱惑而冲动购物的人。", "看到 easily 和 by，想到“容易被诱惑”。tempt 是“诱惑”，those easily tempted by 相当于 those who are easily tempted by。"]
+        ]
+      },
+      {
+        number: 6, title: "短语填空",
+        items: [
+          ["If you have ___, food in your refrigerator, and clothes on your back, you are richer than many people in this world.", "a roof over your head", "a roof over one’s head", "on the verge of|for good|come to his aid", "如果你有地方住，冰箱里有食物，身上有衣服穿，你就比世界上许多人更富有。", "头上有屋顶，意味着有住处。a roof over one’s head 表示“有栖身之所”，主语是 you，用 your。"],
+          ["The team ___ in fifth place at the most recent Asian Games, failing to earn a medal for the first time in 48 years.", "wound up", "wind up", "packed up|accounted for|scraped together", "这支队伍在最近一届亚运会上最终排名第五，48 年来首次未能获得奖牌。", "看到 in fifth place，想到最终名次。wind up 表示“最终处于某种状态”，这里用过去式 wound up。"],
+          ["He and four classmates formed the company and ___ a combined start-up sum of 40,000 yuan.", "scraped together", "scrape … together", "packed up|wound up|came to his aid", "他和四名同学创办了这家公司，合力凑出了 4 万元启动资金。", "想象每个人把手头的钱一点点凑起来。scrape together 表示“设法凑齐”，与 formed 并列，填 scraped together。"],
+          ["They shoulder the task of conducting research on the protection of rare plants or plants ___ extinction (灭绝).", "on the verge of", "", "for good|wind up|account for", "他们肩负着研究如何保护珍稀植物或濒临灭绝植物的任务。", "verge 是“边缘”。站在灭绝的边缘，就是 on the verge of extinction（濒临灭绝）。"],
+          ["The treatment was completely successful and the pain disappeared ___.", "for good", "", "on the verge of|wind up|account for", "治疗完全成功，疼痛彻底消失了。", "看到 completely successful，想到疼痛再也没有回来。for good 表示“永久地”，记住 disappear for good（彻底消失）。"],
+          ["According to a report, Asian market ___ 62 percent of the company’s revenue last year.", "accounted for", "account for", "wound up|packed up|scraped together", "据一份报告称，去年亚洲市场占该公司收入的 62%。", "看到百分比和总收入，想到“占比”。account for 表示“占……比例”，last year 提示过去式 accounted for。"],
+          ["When he is in a difficult situation, his friends ___, giving emotional and material support.", "come to his aid", "come to sb.’s aid", "wind up|pack up|account for", "当他身处困境时，朋友们会前来帮助他，给予情感和物质上的支持。", "aid 表示“帮助”。看到 difficult situation 和 support，想起 come to somebody’s aid（前来帮助某人）。受帮助的是他，所以用 his。"],
+          ["Any construction waste and household waste generated during construction must be ___ and taken away.", "packed up", "pack … up", "wound up|accounted for|scraped together", "施工期间产生的所有建筑垃圾和生活垃圾都必须打包清运。", "先打包，再运走。pack up 表示“打包”，垃圾是被打包的，must be 后用过去分词 packed up，与 taken away 并列。"]
+        ]
+      }
+    ]
+  }
 ];
