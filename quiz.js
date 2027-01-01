@@ -1,16 +1,45 @@
 const byId = id => document.getElementById(id);
-const key = "english-final.unit1.v1";
-const count = questions.length;
-let state = { current: 0, answers: [] };
-try {
-  const saved = JSON.parse(localStorage.getItem(key));
-  if (saved && Number.isInteger(saved.current) && questions[saved.current] &&
-      Array.isArray(saved.answers) && saved.answers.length <= count &&
-      saved.answers.every((answer, i) => answer === null || questions[i].choices.includes(answer))) {
-    state = saved;
+let key, count, groups, questions, state;
+
+function openUnit() {
+  const number = Number(location.hash.slice(1));
+  const unit = units.find(item => item.number === number) || units[0];
+  groups = unit.groups;
+  questions = groups.flatMap(group => group.items.map((item, index) => {
+    const [sentence, answer, base, distractors, translation, tip] = item;
+    return { number: group.number, title: group.title, index: index + 1,
+      sentence, answer, base, choices: [answer, ...distractors.split("|")], translation, tip };
+  }));
+  count = questions.length;
+  key = "english-final.unit" + unit.number + ".v1";
+  state = { current: 0, answers: [] };
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (saved && Number.isInteger(saved.current) && questions[saved.current] &&
+        Array.isArray(saved.answers) && saved.answers.length <= count &&
+        saved.answers.every((answer, i) => answer === null || questions[i].choices.includes(answer))) {
+      state = saved;
+    }
+  } catch {
+    byId("warning").hidden = false;
   }
-} catch {
-  byId("warning").hidden = false;
+  const name = "Unit " + unit.number;
+  document.title = "英语期末练习 · " + name;
+  byId("unitName").textContent = name;
+  byId("unitTitle").textContent = unit.title;
+  const nav = byId("units");
+  nav.hidden = units.length < 2;
+  nav.replaceChildren();
+  for (const entry of units) {
+    const link = document.createElement("a");
+    link.href = "#" + entry.number;
+    link.textContent = "第 " + entry.number + " 单元";
+    if (entry === unit) link.setAttribute("aria-current", "page");
+    nav.append(link);
+  }
+  byId("navigator").close();
+  render();
+  window.scrollTo(0, 0);
 }
 
 function save() {
@@ -131,4 +160,5 @@ function navigate(wrongOnly) {
 }
 byId("map").onclick = () => navigate(false);
 byId("review").onclick = () => navigate(true);
-render();
+window.addEventListener("hashchange", openUnit);
+openUnit();

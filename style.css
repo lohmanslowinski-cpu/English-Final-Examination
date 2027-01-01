@@ -52,6 +52,9 @@ dialog form { float: right; }
 #numbers div { display: grid; gap: 5px; grid-template-columns: repeat(5, 1fr); }
 #numbers button { border: 1px solid #ddd; padding: 10px 2px; }
 #numbers button[aria-current] { border: 2px solid var(--green); }
+#units:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 16px; }
+#units a { padding: 9px 12px; border-radius: 8px; color: var(--green); text-decoration: none; }
+#units a[aria-current] { background: var(--green); color: white; }
 @media (max-width: 650px) {
   body { padding: 0 14px 24px; }
   header { gap: 5px; height: 58px; }
