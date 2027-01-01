@@ -185,4 +185,68 @@ const units = [{
       }
     ]
   }
+,
+  {
+    number: 4,
+    title: "Work and happiness",
+    groups: [
+      {
+        number: 3, title: "词汇填空",
+        items: [
+          ["He is measuring the depth of the hole to ___ how much climbing line we’ll need to get us down and back up again.", "gauge", "", "abolish|foster|contend", "他正在测量洞的深度，以估算我们下去再爬上来需要多长的攀爬绳。", "先量深度，再估算绳长。gauge 作动词表示“估计、判断”，看到 measuring 和 how much 就想起 gauge how much。"],
+          ["He ___ for the lead in the final round, but ultimately finished in second position.", "contended", "contend", "fostered|gauged|abolished", "他在最后一轮争夺领先位置，但最终获得了第二名。", "看到 for the lead，想到争夺第一。contend for 表示“争夺”，与 finished 同为过去式，填 contended。"],
+          ["Smartphone conversations, which are fairly ___ on commuter trains, can be annoying to fellow commuters.", "commonplace", "", "upcoming|adverse|abolished", "在通勤列车上用智能手机打电话相当常见，可能会让其他乘客感到烦扰。", "common 表示“常见的”。想象每天坐车都能听到有人打电话，记住 fairly commonplace（相当普遍）。"],
+          ["Ask your doctor whether a low-fat diet and a daily walk will ___ to lower your high blood pressure.", "suffice", "", "contend|abolish|foster", "请问问医生，低脂饮食和每天散步是否足以降低你的高血压。", "句子问这两种做法够不够。suffice 表示“足够”，记住 suffice to do something（足以做某事），will 后用原形。"],
+          ["According to the latest statistics, most of the company’s ___ is generated through the sale of smartphones.", "revenue", "", "diversion|gauge|upcoming", "根据最新统计数据，这家公司大部分收入来自智能手机销售。", "看到 company 和 sale，想到公司靠销售获得的收入。revenue 是“营业收入”，记住 generate revenue（创造收入）。"],
+          ["Scientists have learned more about the ___ effects that human activities have on the environment and climate.", "adverse", "", "upcoming|abolished|suffice", "科学家对人类活动给环境和气候带来的不利影响有了更多了解。", "把 adverse 和 effects 连起来记。adverse effects 指“不利影响”，这里指人类活动对环境和气候造成的负面影响。"],
+          ["I learned a great deal from this guide, and I am feeling very confident about my chances of passing the ___ exam.", "upcoming", "", "commonplace|adverse|revenue", "我从这本指南中学到了很多，对通过即将到来的考试很有信心。", "考试还没到，先看指南备考。upcoming 表示“即将到来的”，直接记 upcoming exam（即将举行的考试）。"],
+          ["There are rumors going around that this program will be ___ in November or December and all the work will be stopped.", "abolished", "abolish", "gauged|fostered|contended", "有传言说，这个项目将在十一月或十二月被取消，所有工作都会停止。", "all the work will be stopped 提示项目将被取消。abolish 表示“废除、取消”，will be 后接过去分词 abolished。"],
+          ["This program has transformed the airport’s security screening area into an art gallery and is a pleasant ___ for travelers.", "diversion", "", "revenue|gauge|adverse", "这个项目把机场安检区变成了一座艺术画廊，为旅客提供了一种愉快的消遣。", "等待安检时看看画，转移注意力。divert 表示“转移”，diversion 在这里指“消遣”，记住 a pleasant diversion。"],
+          ["We hope that the new series of music festivals will ___ interest in the arts in general and increase the city’s international reputation.", "foster", "", "abolish|contend|suffice", "我们希望这一系列新音乐节能培养人们对各类艺术的兴趣，并提高这座城市的国际声誉。", "音乐节能让人逐渐喜欢上艺术。foster 表示“培养、促进”，记住 foster interest in（培养对……的兴趣）。"]
+        ]
+      },
+      {
+        number: 4, title: "构词填空",
+        items: [
+          ["In the last half-century, women have entered into law ___ in increasing numbers, especially in larger police agencies.", "enforcement", "", "recruitment|shipment|resentment", "过去半个世纪里，越来越多的女性进入执法领域，尤其是在规模较大的警务机构中。", "看到 police agencies 就想到执法。enforce 是“执行”，加 -ment 得到 enforcement。law enforcement 是固定搭配，意为“执法”。"],
+          ["It took me two days to get the furniture cleaned, packed, and ready for ___ to my new home.", "shipment", "", "recruitment|enforcement|resentment", "我花了两天时间把家具清洁、打包好，准备运往新家。", "清洁、打包之后就是运输。ship 作动词表示“运送”，加 -ment 得到 shipment，记住 ready for shipment（准备发运）。"],
+          ["The museum’s management had placed a ban on selling more than one duplicate print from the collection to avoid ___.", "commercialism", "", "terrorism|realism|imperialism", "为了避免过度商业化，博物馆管理层曾禁止出售藏品的同一复制版画超过一幅。", "限制出售复制品是为了避免过分追求商业利益。commercial 表示“商业的”，commercialism 指过度重视商业利益的倾向。"],
+          ["Within a work of magical ___, the world is still grounded in the real world, but fantastical elements are considered normal.", "realism", "", "imperialism|materialism|terrorism", "在魔幻现实主义作品中，故事世界仍以现实世界为基础，却把奇幻元素视为平常事。", "看到 magical 和 real world 就联想到魔幻现实主义。real 加 -ism 得到 realism，直接记 magical realism。"],
+          ["This is a well-known online ___ fair connecting job-seekers with leading employers looking for skilled talent.", "recruitment", "", "shipment|enforcement|resentment", "这是一场知名的线上招聘会，为求职者和寻找专业人才的知名雇主牵线搭桥。", "job-seekers 和 employers 在同一场活动相遇，就是招聘会。recruit 是“招聘”，记住 recruitment fair。"],
+          ["Roman ___ introduced extremes of wealth and poverty that sharpened the social and economic conflicts within the Roman state.", "imperialism", "", "terrorism|realism|shipment", "罗马帝国主义造成了贫富两极分化，加剧了罗马国内的社会和经济矛盾。", "从 Roman 联想到罗马帝国。empire 是“帝国”，imperial 是“帝国的”，加 -ism 得到 imperialism（帝国主义）。"],
+          ["What impressed us most was that he did this without ___ or complaint, and had a great work ethic.", "resentment", "", "enforcement|recruitment|shipment", "最让我们印象深刻的是，他做这件事时毫无怨气，也没有抱怨，而且有很好的职业道德。", "complaint 是“抱怨”，与之并列的词表示内心的怨气。resent 加 -ment 得到 resentment，记住 without resentment or complaint。"],
+          ["The book examines the results of terror attacks and analyzes the responses to ___.", "terrorism", "", "commercialism|realism|materialism", "这本书考察了恐怖袭击造成的后果，并分析了人们应对恐怖主义的方式。", "前面的 terror attacks 已经给出词根 terror。加 -ism 得到 terrorism（恐怖主义），记住 responses to terrorism。"],
+          ["Here are two ways to avoid ___: discovering the joy of generosity and satisfying your spiritual hunger.", "materialism", "", "imperialism|realism|terrorism", "避免过度追求物质享受有两种方法，一是体会慷慨给予的快乐，二是满足精神上的渴望。", "spiritual hunger 指精神渴望，与物质追求相对。material 加 -ism 得到 materialism，这里指过度看重物质享受。"]
+        ]
+      },
+      {
+        number: 5, title: "选词填空",
+        items: [
+          ["Surprisingly, the study revealed that the ___ that people are happy when they have a good salary, isn’t true.", "notion", "", "carrier|motion|barrier", "令人惊讶的是，研究表明，认为人们只要薪水高就会幸福的观念并不正确。", "空格后面的 that 从句说明一种看法的具体内容。notion 表示“观念、看法”，记住 the notion that（认为……的观点）。"],
+          ["So, what should people do to keep their spirits up and, at the same time, ___ a sense of joy at work?", "foster", "", "abolish|reflecting|refraining", "那么，人们该怎么做才能保持精神振奋，同时培养工作中的愉悦感呢？", "把快乐感想成需要慢慢培养的习惯。foster a sense of joy 表示“培养愉悦感”，与 keep 并列用动词原形。"],
+          ["Happiness is a state of mind, ___ an attitude.", "reflecting", "", "refraining|complaining|indebted", "幸福是一种心理状态，反映出一种态度。", "像镜子反映影像一样，心理状态也能反映态度。reflect 是“反映”，逗号后用现在分词 reflecting 补充说明。"],
+          ["Staying happy at work is totally based on your motivation and a positive outlook toward your job, not on ___ rewards or material gain.", "monetary", "", "bored|indebted|exhaustive", "在工作中保持快乐完全取决于自己的动力和对工作的积极态度，而非金钱奖励或物质收益。", "看到 material gain 就联想到金钱。monetary 和 money 都与钱有关，记住 monetary rewards（金钱奖励）。"],
+          ["Always remembering the good aspects of the work and ___ from thinking about what makes you unhappy are important to happiness.", "refraining", "", "complaining|reflecting|foster", "常常记住工作中美好的一面，克制自己不去想那些让你不开心的事，这两点对幸福很重要。", "看到 from thinking 就想起 refrain from doing（克制自己不做某事）。与 remembering 并列，用 refraining。"],
+          ["Negativity and ___ about bad things are easy; it is looking at the bright side that is the difficult part of a job.", "complaining", "", "reflecting|refraining|abolish", "消极看待问题、抱怨不好的事情都很容易，工作中难的是看到光明的一面。", "看到 about bad things，联想 complain about（抱怨……）。这里把抱怨当作一种行为，用动名词 complaining。"],
+          ["Rather than looking for help and ___ from other people, challenge yourself and take charge of your own growth professionally.", "incentives", "", "clusters|motion|barrier", "与其向别人寻求帮助和激励，不如挑战自己，主动掌握自己的职业发展。", "help 和空格里的词都指来自他人的支持。incentive 表示“激励、促使人行动的因素”，记住 help and incentives。"],
+          ["Getting ___ with work is one of the primary factors that cause people to switch jobs.", "bored", "", "monetary|exhaustive|indebted", "对工作感到厌倦是促使人们换工作的主要原因之一。", "想换工作，因为干腻了。记住 get bored with（对……感到厌倦），bored 描述人的感受。"],
+          ["So find new challenges and deal with them by making ___ plans and following them.", "exhaustive", "", "bored|indebted|complaining", "所以，去寻找新的挑战，制订周详的计划并照着执行，以应对这些挑战。", "把所有细节都考虑到，计划就很周详。exhaustive 表示“全面的、详尽的”，记住 exhaustive plans。"],
+          ["It is a good idea to have help from your manager if you hit a(n) ___, but completely relying on someone for your career advancement is unwise.", "barrier", "", "carrier|notion|motion", "如果遇到障碍，向经理求助是个好办法，但完全依赖别人来推动自己的职业发展并不明智。", "想象前进时撞上一道屏障。barrier 表示“障碍”，记住 hit a barrier（遇到阻碍）。"]
+        ]
+      },
+      {
+        number: 6, title: "短语填空",
+        items: [
+          ["The rapid rise in unemployment does ___ the increase in young people living at home, according to research.", "correlate with", "", "contend with|refrain from|conform to", "研究表明，失业率迅速上升确实与住在家里的年轻人数量增加有关。", "看到两项同时上升的数据，想到两者之间的关联。correlate with 表示“与……相关”，does 在这里加强语气，后接原形。"],
+          ["It was a moment of overwhelming excitement when Steve was given the first prize; Tiffany couldn’t ___ hugging and kissing him.", "refrain from", "", "conform to|correlate with|slave away", "史蒂夫获得一等奖时，大家激动万分。蒂芙尼忍不住拥抱并亲吻了他。", "refrain from doing 表示“克制自己不做某事”，前面加 couldn’t 就是“忍不住”。看到 hugging 和 kissing 两个动名词，联想这个搭配。"],
+          ["I guarantee they will ___ to come and spend time with you because you have made them feel welcome.", "be counting down the days", "", "slave away|refrain from|conform to", "我保证他们会数着日子盼着来和你共度时光，因为你让他们感到自己很受欢迎。", "想象在日历上每天划掉一天。count down 表示“倒计时”，be counting down the days 表示“数着日子期盼”。will 后用 be。"],
+          ["She spent the next 10 years ___ to pay back the money they had borrowed from the bank.", "slaving away", "slave away", "refraining from|conforming to|correlating with", "接下来的十年里，她一直辛苦劳作，为了还清他们从银行借的钱。", "十年苦干还债，想到 slave away（拼命工作）。spend 时间 doing something 表示“花时间做某事”，所以用 slaving away。"],
+          ["This is a rare opportunity and he just can’t wait to ___ the interesting new project.", "sink his teeth into", "sink one’s teeth into", "refrain from|correlate with|conform to", "这是一个难得的机会，他迫不及待地想全身心投入这个有趣的新项目。", "想象咬住一项任务不松口。sink one’s teeth into 表示“全力投入”，主语是 he，所以用 his。"],
+          ["The travel agency offers considerate care for its customers when they encounter unplanned circumstances or must ___ an unfamiliar environment.", "contend with", "", "correlate with|refrain from|conform to", "当顾客遇到意外情况或不得不应对陌生环境时，这家旅行社会为他们提供周到的照顾。", "看到陌生环境，想到要应对困难。contend with 是“应对”，第 3 大题的 contend for the lead 是“争夺领先位置”。"],
+          ["One teacher will be ___ the distance learning teacher for students who choose to start the school year that way.", "designated as", "designate … as", "correlated with|conformed to|refrained from", "对于选择以远程学习方式开始新学年的学生，学校将指定一名教师担任他们的远程教学老师。", "designate A as B 表示“指定 A 担任 B”。这里教师是被指定的，will be 后用 designated as。"],
+          ["The deepening cooperation between the two countries meets the development needs of both sides and ___ the will of the people of both sides.", "conforms to", "conform to", "contends with|refrains from|slaves away", "两国不断深化的合作满足了双方的发展需要，也符合两国人民的意愿。", "记住 conform to the will of the people（符合人民的意愿）。主语 cooperation 是单数，与 meets 并列，填 conforms to。"]
+        ]
+      }
+    ]
+  }
 ];
