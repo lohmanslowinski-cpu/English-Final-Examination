@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>英语期末练习</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script defer src="questions.js"></script>
-  <script defer src="clues.js"></script>
-  <script defer src="quiz.js?v=2"></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script defer src="questions.js?v=3"></script>
+  <script defer src="clues.js?v=3"></script>
+  <script defer src="quiz.js?v=4"></script>
 </head>
 <body>
   <header>
@@ -17,6 +17,7 @@
     <span id="counter"></span>
   </header>
   <main>
+    <p id="loading" role="status">正在加载题库。如果长时间没有响应，请刷新页面。</p>
     <section id="home">
       <div class="intro">
         <div><h1>期末复习</h1><p>6 个单元 · <span id="total"></span> 道原题</p></div>
@@ -35,6 +36,7 @@
         <a href="#wrong"><strong>错题强化训练</strong><span id="wrongCount"></span></a>
         <a href="#memory"><strong>速记背诵模式</strong><span>关键词、中文翻译和记忆口诀</span></a>
       </nav>
+      <button id="resetAll" class="reset" aria-haspopup="dialog">重置全部进度</button>
     </section>
     <section id="practice" hidden>
     <nav id="units" aria-label="选择单元"></nav>
@@ -43,6 +45,10 @@
       <img src="desk.png" alt="" width="350" height="175">
     </section>
     <progress id="progress" aria-label="已答题数"></progress>
+    <div class="resetBar">
+      <button id="resetRound" class="reset" aria-haspopup="dialog">重置本轮</button>
+      <button id="resetUnit" class="reset" aria-haspopup="dialog">重置本单元</button>
+    </div>
     <article>
       <section id="empty" hidden>
         <h2>错题本是空的</h2>
@@ -82,7 +88,7 @@
     <p id="warning" hidden>当前浏览器无法保存进度，关闭页面后将重新开始。</p>
   </main>
   <dialog id="navigator">
-    <form method="dialog"><button>关闭</button></form>
+    <form method="dialog"><button type="button" id="closeMap">关闭</button></form>
     <h2>题号导航</h2>
     <p id="legend">✓ 答对　× 答错　· 未答</p>
     <div id="numbers"></div>
@@ -91,8 +97,16 @@
     <h2>确认交卷</h2>
     <p id="submissionInfo"></p>
     <form method="dialog">
-      <button>继续答题</button>
-      <button class="primary" id="submit">确认交卷</button>
+      <button type="button" id="cancelSubmit">继续答题</button>
+      <button type="button" class="primary" id="submit">确认交卷</button>
+    </form>
+  </dialog>
+  <dialog id="resetDialog" aria-labelledby="resetTitle">
+    <h2 id="resetTitle"></h2>
+    <p id="resetInfo"></p>
+    <form method="dialog">
+      <button type="button" id="cancelReset">取消</button>
+      <button type="button" id="confirmReset" class="primary">确认重置</button>
     </form>
   </dialog>
 </body>

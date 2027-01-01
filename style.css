@@ -1,5 +1,10 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+button, a { touch-action: manipulation; }
+dialog:not([open]) { display: none; }
+.fallbackDialog { overflow: hidden; }
+.fallbackDialog::before { content: ""; position: fixed; inset: 0; background: #15273c66; z-index: 1; }
+.fallbackDialog dialog[open] { display: block; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); max-height: 85vh; overflow: auto; z-index: 2; margin: 0; }
 :root {
   --ink: #172740;
   --green: #124f42;
@@ -39,8 +44,13 @@ h1 { font: bold clamp(3rem, 8vw, 6.4rem)/1 Georgia, serif; margin: 0; letter-spa
 #empty a, #recall b { color: var(--green); }
 #recall { line-height: 1.7; }
 #keyword { color: var(--green); font-weight: bold; }
-#submission form { float: none; text-align: right; }
-#submissionInfo { line-height: 1.7; }
+#submission form, #resetDialog form { float: none; text-align: right; }
+#submissionInfo, #resetInfo { line-height: 1.7; }
+.reset { color: var(--red); display: block; margin: 12px auto 0; font-size: .94rem; min-height: 44px; }
+#practice #progress { margin-bottom: 0; }
+.resetBar { display: flex; justify-content: flex-end; }
+.resetBar button { margin: 0; }
+#confirmReset { background: var(--red); }
 .intro p { font: 1.35rem Georgia, serif; margin: 8px 0 0; }
 progress { display: block; appearance: none; width: 100%; height: 7px; border: 0; overflow: hidden; border-radius: 9px; background: #d6dbce; margin-bottom: 24px; }
 progress::-webkit-progress-bar { background: #d6dbce; }
@@ -54,7 +64,9 @@ h2, h3 { color: var(--green); font-size: 1.05rem; margin: 0; }
 #options { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 #options button { display: flex; align-items: center; text-align: left; gap: 16px; color: var(--ink); border: 1px solid #709188; font: bold 1.32rem Georgia, serif; min-height: 62px; }
 #options button span { text-align: center; background: var(--green); color: white; border-radius: 50%; flex: 0 0 34px; font: 1.1rem/34px Georgia, serif; }
-#options button:enabled:hover, #map:hover, #previous:enabled:hover { background: #e8f1eb; }
+@media (hover: hover) {
+  #options button:enabled:hover, #map:hover, #previous:enabled:hover { background: #e8f1eb; }
+}
 #options button[aria-pressed="true"] { background: #e1eee9; box-shadow: inset 0 0 0 2px var(--green); }
 #options .correct, #numbers .correct { background: #e1f2e8; border-color: var(--green); }
 #options .wrong, #numbers .wrong { background: #ffede7; border-color: var(--red); color: var(--red); }
