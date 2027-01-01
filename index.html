@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>英语期末练习</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <script defer src="questions.js?v=3"></script>
   <script defer src="clues.js?v=3"></script>
-  <script defer src="quiz.js?v=4"></script>
+  <script defer src="quiz.js?v=5"></script>
 </head>
 <body>
   <header>
     <strong><a href="#">英语期末练习</a></strong>
+    <button id="resetAll" class="reset" aria-haspopup="dialog">重置全部进度</button>
     <a href="#" id="homeLink">模式首页</a>
     <button id="map" aria-haspopup="dialog">题号导航</button>
     <span id="counter"></span>
@@ -36,19 +37,18 @@
         <a href="#wrong"><strong>错题强化训练</strong><span id="wrongCount"></span></a>
         <a href="#memory"><strong>速记背诵模式</strong><span>关键词、中文翻译和记忆口诀</span></a>
       </nav>
-      <button id="resetAll" class="reset" aria-haspopup="dialog">重置全部进度</button>
     </section>
     <section id="practice" hidden>
+    <div class="resetBar">
+      <button id="resetRound" class="reset" aria-haspopup="dialog">重置本轮</button>
+      <button id="resetUnit" class="reset" aria-haspopup="dialog">重置本单元</button>
+    </div>
     <nav id="units" aria-label="选择单元"></nav>
     <section class="intro">
       <div><h1 id="unitName"></h1><p id="unitTitle"></p></div>
       <img src="desk.png" alt="" width="350" height="175">
     </section>
     <progress id="progress" aria-label="已答题数"></progress>
-    <div class="resetBar">
-      <button id="resetRound" class="reset" aria-haspopup="dialog">重置本轮</button>
-      <button id="resetUnit" class="reset" aria-haspopup="dialog">重置本单元</button>
-    </div>
     <article>
       <section id="empty" hidden>
         <h2>错题本是空的</h2>

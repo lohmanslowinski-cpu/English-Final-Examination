@@ -46,10 +46,10 @@ h1 { font: bold clamp(3rem, 8vw, 6.4rem)/1 Georgia, serif; margin: 0; letter-spa
 #keyword { color: var(--green); font-weight: bold; }
 #submission form, #resetDialog form { float: none; text-align: right; }
 #submissionInfo, #resetInfo { line-height: 1.7; }
-.reset { color: var(--red); display: block; margin: 12px auto 0; font-size: .94rem; min-height: 44px; }
-#practice #progress { margin-bottom: 0; }
-.resetBar { display: flex; justify-content: flex-end; }
-.resetBar button { margin: 0; }
+.reset { color: var(--red); font-size: .94rem; min-height: 44px; padding: 8px 12px; }
+.resetBar { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+#resetAll, #resetUnit { background: #fff6ef; border: 1px solid #cb8979; font-weight: bold; }
+#resetRound { border: 1px solid #d5c3b7; }
 #confirmReset { background: var(--red); }
 .intro p { font: 1.35rem Georgia, serif; margin: 8px 0 0; }
 progress { display: block; appearance: none; width: 100%; height: 7px; border: 0; overflow: hidden; border-radius: 9px; background: #d6dbce; margin-bottom: 24px; }
@@ -88,7 +88,7 @@ dialog form { float: right; }
 #numbers div { display: grid; gap: 5px; grid-template-columns: repeat(5, 1fr); }
 #numbers button { border: 1px solid #ddd; padding: 10px 2px; }
 #numbers button[aria-current] { border: 2px solid var(--green); }
-#units:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 16px; }
+#units:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 10px; }
 #units a { padding: 9px 12px; border-radius: 8px; color: var(--green); text-decoration: none; }
 #units a[aria-current] { background: var(--green); color: white; }
 @media (max-width: 650px) {

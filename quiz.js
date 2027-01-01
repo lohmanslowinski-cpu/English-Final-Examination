@@ -159,6 +159,7 @@ function openMode() {
   byId("home").hidden = !home;
   byId("practice").hidden = home;
   byId("homeLink").hidden = home;
+  byId("resetAll").hidden = !home;
   byId("map").hidden = home;
   byId("counter").hidden = home;
   records = loadRecords();
@@ -198,6 +199,7 @@ function start(round) {
   byId("empty").hidden = Boolean(count);
   byId("resetRound").hidden = !count;
   byId("resetUnit").hidden = Boolean(modes[mode]);
+  byId("resetUnit").textContent = "重置第 " + mode + " 单元";
   save();
   render();
 }
