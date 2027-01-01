@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>英语期末练习 · Unit 1</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="quiz.js"></script>
+</head>
+<body>
+  <header>
+    <strong>英语期末练习</strong>
+    <button id="map" aria-haspopup="dialog">题号导航</button>
+    <span id="counter"></span>
+  </header>
+  <main>
+    <section class="intro">
+      <div><h1>Unit 1</h1><p>The digital age: Are we ready?</p></div>
+      <img src="desk.png" alt="" width="350" height="175">
+    </section>
+    <progress id="progress" aria-label="已答题数"></progress>
+    <article>
+      <section id="exercise">
+        <h2 id="label"></h2>
+        <p id="sentence" tabindex="-1" lang="en"></p>
+        <div id="options" lang="en"></div>
+        <section id="feedback" hidden aria-live="polite">
+          <h3 id="result"></h3>
+          <p><b>整句翻译</b><span id="translation"></span></p>
+          <p><b>记忆方法</b><span id="tip"></span></p>
+        </section>
+      </section>
+      <section id="summary" hidden>
+        <h2>本轮练习完成</h2>
+        <p id="score"></p>
+        <button id="review">查看错题</button>
+        <button id="restart" class="primary">再练一轮</button>
+      </section>
+      <footer id="actions">
+        <button id="previous">上一题</button>
+        <button id="next" class="primary">下一题</button>
+      </footer>
+    </article>
+    <p id="warning" hidden>当前浏览器无法保存进度，关闭页面后将重新开始。</p>
+  </main>
+  <dialog id="navigator">
+    <form method="dialog"><button>关闭</button></form>
+    <h2>题号导航</h2>
+    <p>✓ 答对　× 答错　· 未答</p>
+    <div id="numbers"></div>
+  </dialog>
+</body>
+</html>
